@@ -1,0 +1,4 @@
+Flask-Mail
+flask
+gunicorn
+python-dotenv
